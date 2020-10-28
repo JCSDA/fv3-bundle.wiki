@@ -30,7 +30,7 @@ Unless working in the application container (where the code is pre-built) users 
 
 ## DOCUMENTATION AND SUPPORT
 
-Documentation for JEDI-FV3 can be found at [jedi-docs](jedi-docs.jcsda.org). Users are encouraged to explore the documentation for detailed descriptions of the source code, development practices and build systems. Note that users are also encouraged to contribute to the documentation, which can be done by submitting to the JEDI-DOCS repository at https://github.com/JCSDA/jedi-docs. JEDI source code includes DOXYGEN comments and the DOXYGEN generated pages can be found [here](jedi-docs.jcsda.org). These pages are useful for learning more about the way the software is structured.
+Documentation for JEDI-FV3 can be found at [jedi-docs](https://jedi-docs.jcsda.org). Users are encouraged to explore the documentation for detailed descriptions of the source code, development practices and build systems. Note that users are also encouraged to contribute to the documentation, which can be done by submitting to the JEDI-DOCS repository at https://github.com/JCSDA/jedi-docs. JEDI source code includes DOXYGEN comments and the DOXYGEN generated pages can be found [here](jedi-docs.jcsda.org). These pages are useful for learning more about the way the software is structured.
 
 ## APPLICATIONS
 
