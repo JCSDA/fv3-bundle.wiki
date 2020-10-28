@@ -8,9 +8,9 @@ JEDI-FV3 1.0.0 is the initial release of the implementation of JEDI for models b
 
 JEDI-FV3 1.0.0 is highly modular software and the required source code spans several repositories in various categories. All this software is available open source from https://github.com/JCSDA
 
+* The generic data assimilation components **OOPS**, **UFO**, **SABER** and **IODA** provide the central data assimilation capabilities. **OOPS** is the heart of JEDI, defining interfaces and data assimilation applications. **UFO** provides generic observation operators. **IODA** provides the in-memory data access and management and IO for observations. **SABER** provides generic interfaces for covariance matrix operations.
 * **FV3-JEDI** implements the JEDI applications for FV3-based forecast models and provides all the configuration and executables for running applications.
 * **FV3-JEDI-LINEARMODEL** contains the tangent linear and adjoint versions of FV3 and physics, built by NASA’s Global Modeling and Assimilation Office. 
-* The generic data assimilation components **OOPS**, **UFO**, **SABER** and **IODA** provide the central data assimilation capabilities. **OOPS** is the heart of JEDI, defining interfaces and data assimilation applications. **UFO** provides generic observation operators. **IODA** provides the in-memory data access and management and IO for observations. **SABER** provides generic interfaces for covariance matrix operations.
 * **GFDL_atmos_cubed_sphere** and **FMS** provide the FV3 dynamical core and its associated library. These are provided by NOAA but contain minor modifications to provide a JEDI-friendly build system.
 * **FEMPS** is a Finite element mesh Poisson solver that works on cubed-sphere fields and is used in error covariance modeling.
 * The libraries **ECKIT**, **FCKIT** and **ATLAS** provide general utilities used by all other components.
