@@ -18,7 +18,7 @@ JEDI-FV3 1.0.0 is highly modular software and the required source code spans sev
 ## BUILD SYSTEM
 
 Several modes of building and running JEDI-FV3 are supported with this release:
-* Using a pre-compiled [application container](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/using/jedi_environment/containers.html#available-containers).
+* Using a pre-compiled [tutorial container](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/using/jedi_environment/containers.html#available-containers).
 * Using a [development container](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/using/jedi_environment/containers.html#available-containers). 
 * Using [Amazon Web Services](https://jedi-docs.jcsda.org).
 * Using pre-prepared modules maintained on several [HPC platforms](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/developer/jedi_environment/modules.html?highlight=modules). These include NOAA's Hera machine, NASA NCCS's Discover machine, UCAR's Cheyenne machine, Orion at Mississippi State and S4 at the University of Wisconsin 
