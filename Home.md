@@ -24,8 +24,9 @@ Several modes of building and running JEDI-FV3 are supported with this release:
 * Using pre-prepared modules maintained on several [HPC platforms](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/developer/jedi_environment/modules.html?highlight=modules). These include NOAA's Hera machine, NASA NCCS's Discover machine, UCAR's Cheyenne machine and S4 at the university of Wisconsin 
 * By self installing all of the dependencies using [JEDI-STACK](https://github.com/JCSDA/jedi-stack). This repository includes everything required to build the system, beginning with installation of the source code compilers.
 
-Unless working in the application container (where the code is pre-built) users clone only the FV3-BUNDLE to get started. This is essentially a convenience package that will clone only this repository and it will in turn clone and build all the required dependencies. Users can obtain this software with:
-git clone -b 1.0.0 https://github.com/jcsda/fv3-bundle
+Unless working in the application container (where the code is pre-built) users clone only the FV3-BUNDLE to get started. FV3-BUNDLE is essentially a convenience package that will clone clone and build all the required JEDI-FV3 dependencies. Users can obtain this software with:
+
+`git clone -b 1.0.0 https://github.com/jcsda/fv3-bundle`
 
 ## DOCUMENTATION AND SUPPORT
 
