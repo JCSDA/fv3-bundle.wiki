@@ -15,12 +15,14 @@ JEDI-FV3 1.0.0 is highly modular software and the required source code spans sev
 * **FEMPS** is a Finite element mesh Poisson solver that works on cubed-sphere fields and is used in error covariance modeling.
 * The libraries **ECKIT**, **FCKIT** and **ATLAS** provide general utilities used by all other components.
 
+Descriptions of the various components of JEDI are available [here](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/inside/jedi-components/index.html).
+
 ## BUILD SYSTEM
 
 Several modes of building and running JEDI-FV3 are supported with this release:
-* Using a pre-compiled [tutorial container](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/using/jedi_environment/containers.html#available-containers).
-* Using a [development container](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/using/jedi_environment/containers.html#available-containers). 
-* Using [Amazon Web Services](https://jedi-docs.jcsda.org).
+* Using a pre-compiled [tutorial container](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/learning/tutorials/level1/index.html).
+* Using a [development container](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/learning/tutorials/level2/index.html). 
+* Using [Amazon Web Services](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/using/jedi_environment/cloud/index.html).
 * Using pre-prepared modules maintained on several [HPC platforms](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/developer/jedi_environment/modules.html?highlight=modules). These include NOAA's Hera machine, NASA NCCS's Discover machine, UCAR's Cheyenne machine, Orion at Mississippi State and S4 at the University of Wisconsin 
 * By self installing all of the dependencies using [JEDI-STACK](https://github.com/JCSDA/jedi-stack). This repository includes everything required to build the system, beginning with installation of the source code compilers.
 
@@ -30,7 +32,7 @@ Unless working in the application container (where the code is pre-built) users 
 
 ## DOCUMENTATION AND SUPPORT
 
-Documentation for JEDI-FV3 can be found at [jedi-docs](https://jedi-docs.jcsda.org). Users are encouraged to explore the documentation for detailed descriptions of the source code, development practices and build systems. Note that users are also encouraged to contribute to the documentation, which can be done by submitting to the JEDI-DOCS repository at https://github.com/JCSDA/jedi-docs. JEDI source code includes DOXYGEN comments and the DOXYGEN generated pages can be found [here](https://jedi-docs.jcsda.org). These pages are useful for learning more about the way the software is structured.
+Documentation for JEDI-FV3 can be found at [jedi-docs](https://jedi-docs.jcsda.org). Users are encouraged to explore the documentation for detailed descriptions of the source code, development practices and build systems. Note that users are also encouraged to contribute to the documentation, which can be done by submitting to the JEDI-DOCS repository at https://github.com/JCSDA/jedi-docs. JEDI source code includes DOXYGEN comments and the DOXYGEN generated pages can be found under the documentation for [each component](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/inside/jedi-components/index.html). These pages are useful for learning more about the way the software is structured.
 
 ## APPLICATIONS
 
@@ -44,4 +46,4 @@ JEDI-FV3 works directly with cubed-sphere data structures and can read data in t
 
 ### Observations
 
-The [IODA-PLOTS](https://github.com/JCSDA/ioda-plots) visualization package is provided with the release and can be used to plot a variety of observation statistics. 
+Utilities are provided for plotting observation statistics from the data output by IODA. Use of these tools can be explored through the [tutorials](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/learning/tutorials/index.html).
