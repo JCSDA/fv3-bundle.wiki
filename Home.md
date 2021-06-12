@@ -1,3 +1,4 @@
+---
 # JEDI-FV3 1.0.0 RELEASE NOTES
 
 The Joint Effort for Data assimilation Integration (JEDI) is a development project led by the Joint Center for Satellite Data Assimilation (JCSDA). The purpose of JEDI is to provide a comprehensive generic data assimilation system that will accelerate data assimilation developments and the uptake of new observation platforms for the community.
