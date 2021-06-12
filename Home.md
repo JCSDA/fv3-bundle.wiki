@@ -1,3 +1,56 @@
+# JEDI-FV3 1.1.0 RELEASE NOTES
+
+JCSDA is pleased to announce the public release of JEDI-FV3 1.1.0 on June 11, 2021.  JEDI-FV3 is a multi-component software package that provides everything that is needed to run DA applications for models that use the FV3 dynamical core, including NOAA’s Global Forecast System (GFS) and NASA’s Goddard Earth Observing System (GEOS).
+
+## CHANGES RELATIVE TO JEDI-FV3 1.0.0
+
+* Major update of IODA (version 2.0.0).
+    - New internal data organization leveraging HDF5 data model (ioda-engines)
+    - New data layout in files for more efficient access to multidimensional data
+    - New interfaces to facilitate future integration of additional file formats (back end engines)
+    - New python API leveraging python/C++ interoperability from the pybind11 package 
+* New observational operators and QC in UFO
+    - H(x), QC, and BC developed to replicate operational capabilities
+* A new online tutorial highlighting the IODA data model and python API
+* New management of tier 1 test data for develop and other branches
+    - New ioda-data, ufo-data, and fv3-jedi-data LFS-enabled GitHub repositories (not required for tagged releases)
+
+## Known Bugs and Issues
+
+#### IODA file versioning
+
+Moving to IODA version 2.0.0 requires a change in the layout in the ioda observation data files. Upgrading all of the ioda converter applications to natively write their output in the ioda-v2 format is work in progress, which is anticipated to be completed in the summer of 2021.
+
+To cover this time when a particular ioda converter has not yet been upgraded to version 2.0, and to also handle the conversion of existing ioda version 1.0 files, a ioda file upgrader is provided with this release. This upgrader can be used to convert version 1.0 files (either existing files or new output files from older converters) into equivalent version 2.0 files for use with JEDI.
+
+After building with your particular bundle, the upgrader application will appear in your build area in the path `bin/ioda-upgrade.x`. The usage for the upgrader is:
+
+```bash
+ioda-upgrade.x [-n] input_file output_file
+```
+`-n`: do not group similar variables into one 2D variable
+
+The "-n" option is typically not necessary as it is reserved for a handful of problematic cases. Please see the ReadTheDocs documentation for more details.
+
+
+#### IODA Python API
+
+To use the ioda python api, one must build the bundle with the following option enabled:
+
+```bash
+ecbuild -DBUILD_PYTHON_BINDINGS=ON <path-to-bundle>/fv3-bundle/
+```
+
+Then, at run time, 
+
+`LD_LIBRARY_PATH` needs to be set to `<install_area>/lib`, where <install_area> is either `your_build_area/lib` or `your_install_prefix/lib`.
+
+`PYTHONPATH` needs to be set to `<install_area>/lib/python<version>`, where `<version>` is 3.6, 3.7, ... according to your python3 version.
+
+Note: a recent version of `pybind11` is essential for this interface to work with all Python versions. In particular, the pybind11 project has noted that “Combining older versions of pybind11 (< 2.6.0) with Python 3.9.0 will trigger undefined behavior that typically manifests as crashes.” Please contact us if you encounter any difficulties.
+
+
+
 ---
 # JEDI-FV3 1.0.0 RELEASE NOTES
 
