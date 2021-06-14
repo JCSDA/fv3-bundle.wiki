@@ -9,8 +9,13 @@ JCSDA is pleased to announce the public release of JEDI-FV3 1.1.0 on June 11, 20
     - New data layout in files for more efficient access to multidimensional data
     - New interfaces to facilitate future integration of additional file formats (back end engines)
     - New python API leveraging python/C++ interoperability from the pybind11 package 
-* New observational operators and QC in UFO
-    - H(x), QC, and BC developed to replicate operational capabilities
+* Substantial enhancement of UFO capabilities
+    - New observation operators, quality control filters, and bias correction codes have been developed to replicate operational capabilities, representing the cumulative effect of 410 updates to the UFO code.
+    - UFO has all necessary functionality to replicate the NOAA-operational GSI system's H(x), bias correction (BC), and quality control (QC) procedures for many radiance, ozone, GNSSRO, and conventional instruments. Examples are provided in the repository.
+        - For radiance-based instruments, UFO can fully reproduce H(x), BC, and QC for AIRS, AMSU-A, ATMS, AVHRR-3, CrIS, IASI, SEVIRI, and SSMI/S. H(x) and BC are implemented for MHS.
+        - For ozone instruments, we reproduce H(x) for OMI, OMPS-limb, and OMPS-nadir.
+        - For GNSSRO, H(x) and QC are implemented for AOPOD, GRAS, IGOR, and TGRS. 
+        - For conventional instruments, we implement H(x) for Aircraft, RASS, Radar VAD wind, Satwind, Scatwind, surface land, and surface marine sensors.
 * A new online tutorial highlighting the IODA data model and python API
 * New management of tier 1 test data for develop and other branches
     - New ioda-data, ufo-data, and fv3-jedi-data LFS-enabled GitHub repositories (not required for tagged releases)
